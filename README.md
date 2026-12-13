@@ -20,3 +20,4 @@ Designed for desktop, tablet and mobile devices.
 
 ## 👨‍💻 Author
 Bibek Das
+GitHub: https://github.com/bibekdas2006
